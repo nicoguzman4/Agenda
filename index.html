@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agenda de Turnos</title>
+  <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+  <h1>Agenda de Turnos</h1>
+  <p>Agenda de Pacientes para la Lic. en Psicologia Martina Diehl</p>
+
+  <!-- time para imagen de reloj, si no text-->
+  <form id="formTurno">
+    <input type="text" id="nombrePaciente" placeholder="Nombre y Apellido" required />
+    <input type="text" id="dia" placeholder="Día (ej: Lunes)" required />
+    <input type="time" id="horario" required />
+    <button type="submit">Agregar Turno</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Paciente</th>
+        <th>Día</th>
+        <th>Horario</th>
+      </tr>
+    </thead>
+    <tbody id="tablaTurnos"></tbody>
+  </table>
+
+
+</body>
+</html>

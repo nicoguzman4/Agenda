@@ -1,0 +1,46 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eec4e5;
+  margin: 0;
+  padding: 0;
+}
+
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction:column;
+    gap: 15px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #df89c9;
+  color: white;
+  border: inset;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8d2d75;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse:separate;
+}
+
+th, td {
+  border: 1px solid #df89c9;
+  padding: 10px;
+  text-align: center;
+}
